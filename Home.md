@@ -21,4 +21,7 @@ struct DataPoint {
 ```
 
 uiTypes are broken down in to
-
+```cpp
+Dial = 1
+BarGraph = 2
+```
