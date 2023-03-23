@@ -25,3 +25,10 @@ uiTypes are broken down in to
 Dial = 1
 BarGraph = 2
 ```
+
+Dial:
+
+![image](https://user-images.githubusercontent.com/66495580/227245747-d91b6ea2-c30b-40df-8b8e-534a02fad89e.png)
+
+WarningLevel and RedLine define the yellow and red Region
+values below 0 are blue
